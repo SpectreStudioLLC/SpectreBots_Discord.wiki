@@ -2,7 +2,7 @@
 
 Guide to making your Discord Developer account to use these scripts.
 
-**## How to Make a Discord Bot in the Developer Portal**
+## How to Make a Discord Bot in the Developer Portal
 
 You can get started by heading to Discord’s Developer Portal. http://discordapp.com/developers/applications
 
@@ -13,7 +13,7 @@ You can get started by heading to Discord’s Developer Portal. http://discordap
 
 **Be sure to enable SERVER MEMBERS INTENT and PRESENCE INTENT.**
 
-**## Adding a Bot to a server**
+## Adding a Bot to a server
 
 * Head back to the Developer Portal and select the OAuth2 page from the left-hand navigation.
 * From this window, you’ll see the OAuth2 URL Generator.
