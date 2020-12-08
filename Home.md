@@ -15,11 +15,11 @@ You can get started by heading to Discord’s Developer Portal. http://discordap
 
 **## Adding a Bot to a server**
 
-Head back to the Developer Portal and select the OAuth2 page from the left-hand navigation.
-From this window, you’ll see the OAuth2 URL Generator.
-This tool generates an authorization URL that hits Discord’s OAuth2 API and authorizes API access using your application’s credentials.
-In this case, you’ll want to grant your application’s bot user access to Discord APIs using your application’s OAuth2 credentials.
-To do this, scroll down and select bot from the SCOPES options and Administrator from BOT PERMISSIONS
-Select Copy beside the URL that was generated for you, paste it into your browser, and select your guild from the dropdown options.
+* Head back to the Developer Portal and select the OAuth2 page from the left-hand navigation.
+* From this window, you’ll see the OAuth2 URL Generator.
+* This tool generates an authorization URL that hits Discord’s OAuth2 API and authorizes API access using your application’s credentials.
+* In this case, you’ll want to grant your application’s bot user access to Discord APIs using your application’s OAuth2 credentials.
+* To do this, scroll down and select bot from the SCOPES options and Administrator from BOT PERMISSIONS
+* Select Copy beside the URL that was generated for you, paste it into your browser, and select your guild from the dropdown options.
 
 
